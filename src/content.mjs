@@ -61,7 +61,13 @@ function inline(t) {
     .replace(/ {2}\n/g, "<br>");
 }
 
-// Markdown subset: headings, paragraphs, > pull quotes, lists, images, links, bold, italic.
+// A YouTube link on a line of its own becomes a player: a thumbnail that loads the video only when clicked.
+// Write it bare (https://youtu.be/ID) or as [Caption](https://youtu.be/ID) to add a caption.
+const ytId = (u) => { const m = String(u).match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([A-Za-z0-9_-]{6,})/); return m ? m[1] : ""; };
+const playSvg = `<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M9 6L22 14L9 22Z" fill="currentColor"/></svg>`;
+const video = (id, cap) => `<figure class="vid"><div class="frame" style="aspect-ratio:16/9" data-yt="${esc(id)}" data-title="${esc(cap || "Video")}"><div class="pl"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy"></div><button class="play" type="button" data-play aria-label="Play ${esc(cap || "video")}">${playSvg}</button></div>${cap ? `<figcaption>${esc(cap)}</figcaption>` : ""}</figure>`;
+
+// Markdown subset: headings, paragraphs, > pull quotes, lists, images, links, bold, italic, YouTube players.
 // If the body is already HTML (some editors save rich text as HTML), it is used as it is.
 export function md(src = "") {
   src = String(src).trim();
@@ -69,12 +75,13 @@ export function md(src = "") {
   return src.split(/\r?\n\s*\r?\n/).map((b) => {
     b = b.trim();
     if (!b) return "";
-    let m;
+    let m, yt;
     if ((m = b.match(/^(#{2,4})\s+(.*)$/s))) return `<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`;
     if (/^#\s/.test(b)) return `<h2>${inline(b.slice(2))}</h2>`;
     if (/^>/.test(b)) return `<blockquote><p>${inline(b.replace(/^>\s?/gm, ""))}</p></blockquote>`;
     if (/^[-*]\s/.test(b)) return `<ul>${b.split(/\n(?=[-*]\s)/).map((li) => `<li>${inline(li.replace(/^[-*]\s+/, ""))}</li>`).join("")}</ul>`;
     if (/^\d+\.\s/.test(b)) return `<ol>${b.split(/\n(?=\d+\.\s)/).map((li) => `<li>${inline(li.replace(/^\d+\.\s+/, ""))}</li>`).join("")}</ol>`;
+    if ((m = b.match(/^(?:\[([^\]]+)\]\()?(https?:\/\/(?:www\.|m\.)?(?:youtube\.com|youtu\.be)\/\S+?)\)?$/)) && (yt = ytId(m[2]))) return video(yt, m[1] || "");
     if ((m = b.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/))) return `<figure><img src="${esc(m[2])}" alt="${esc(m[1])}" loading="lazy">${m[1] ? `<figcaption>${esc(m[1])}</figcaption>` : ""}</figure>`;
     return `<p>${inline(b)}</p>`;
   }).join("\n");

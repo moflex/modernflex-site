@@ -14,7 +14,7 @@ tone: ink
 
 Cinema had a strong 2026 and the next twelve months look even busier. Two of the year's biggest films land on the same Friday this month. A Netflix film gets a proper cinema run for the first time. And by next Christmas, Marvel and Middle-earth will be fighting over the same weekend again.
 
-Here's what we're watching for, in release order. Dates are UK where they've been confirmed. Studios move dates all the time, so check before you book.
+Here's what we're watching for, in release order, with the official trailer under every film that has one so far. Dates are UK where they've been confirmed. Studios move dates all the time, so check before you book.
 
 ## December 2026
 
@@ -22,15 +22,21 @@ Here's what we're watching for, in release order. Dates are UK where they've bee
 
 Robert Downey Jr. is back at Marvel, this time as Doctor Doom, with Pedro Pascal, Chris Hemsworth and Vanessa Kirby in the cast. The plot is still mostly under wraps. What we do know is that Secret Wars follows it a year later, so treat this as part one.
 
+[Avengers: Doomsday, official trailer](https://www.youtube.com/watch?v=irVNGjRFZGk)
+
 ### Dune: Part Three (18 December)
 
 Denis Villeneuve closes his trilogy with an adaptation of Frank Herbert's *Dune Messiah*. Timothée Chalamet's Paul has won his war, and this is the part where the power goes bad. It was filmed for IMAX, and that's how to see it.
 
 The internet has named the shared release date Dunesday. Neither studio blinked, so you'll have to choose which one gets your Friday night.
 
+[Dune: Part Three, official trailer](https://www.youtube.com/watch?v=_k6RThkfv_c)
+
 ### Werwulf (1 January 2027)
 
 Robert Eggers turned Nosferatu into a Christmas event in 2024 and he's trying it again, though the UK waits until New Year's Day while America gets it on Christmas Day. Aaron Taylor-Johnson plays a hunter tracking a beast through a medieval English village, with Willem Dafoe and Lily-Rose Depp alongside him. The dialogue is in Middle English and it was shot on 35mm in the narrow Academy ratio. Expect it to be grim and very good-looking.
+
+[Werwulf, official trailer](https://www.youtube.com/watch?v=cmjpadVj-Vk)
 
 ## January to March 2027
 
@@ -38,21 +44,31 @@ Robert Eggers turned Nosferatu into a Christmas event in 2024 and he's trying it
 
 Gina Prince-Bythewood adapts Tomi Adeyemi's 2018 fantasy novel about a girl trying to bring magic back to her people in the kingdom of Orïsha. The cast is stacked: Thuso Mbedu, Amandla Stenberg, Damson Idris, Cynthia Erivo, Lashana Lynch, Idris Elba and Viola Davis. It's coming out in IMAX.
 
+[Children of Blood and Bone, official trailer](https://www.youtube.com/watch?v=s8LvgBXPo_c)
+
 ### Artificial (22 January)
 
 This one's for anyone who spends too long on tech timelines. Luca Guadagnino's film follows the rise of OpenAI, with Andrew Garfield as Sam Altman and Ike Barinholtz as Elon Musk. Festival reviews have been mixed. Screen Daily rated Garfield but thought the satire pulled its punches. Picturehouse is releasing it here.
+
+[Artificial, official trailer](https://www.youtube.com/watch?v=ufeJbTNq-BI)
 
 ### Narnia: The Magician's Nephew (12 February)
 
 Greta Gerwig's first film since Barbie, and a small piece of industry history: Netflix's first film to get a wide cinema release before it streams. IMAX previews start on 10 February and it arrives on Netflix on 2 April. It's the origin story, the one where Narnia gets made, with Daniel Craig, Carey Mulligan, Emma Mackey and Meryl Streep.
 
+[Narnia: The Magician's Nephew, official trailer](https://www.youtube.com/watch?v=gDJ-ini7fF0)
+
 ### The Thomas Crown Affair (5 March)
 
 Michael B. Jordan directs and stars as the rich thief in a new take on the heist classic, with Adria Arjona, Aubrey Plaza and Kenneth Branagh. The 1968 Steve McQueen version and the 1999 Pierce Brosnan one were as much about the wardrobe as the robbery, so we'll be watching the tailoring as closely as the plot.
 
+[The Thomas Crown Affair, official trailer](https://www.youtube.com/watch?v=BCF6bFHbfCY)
+
 ### The Exorcist: Martyrs (12 March)
 
 Mike Flanagan takes over the franchise. Scarlett Johansson plays a New York detective pulled into a case tied to her own past, while something demonic goes after her son.
+
+[The Exorcist: Martyrs, official trailer](https://www.youtube.com/watch?v=iIEYfH-jg1Y)
 
 ## Spring and summer
 
@@ -81,6 +97,8 @@ The first Simpsons film came out in 2007, so this lands twenty years later. Noth
 ### The Lord of the Rings: The Hunt for Gollum and Avengers: Secret Wars (17 December)
 
 Dunesday gets a sequel. Andy Serkis directs and plays Gollum again in a story set before The Fellowship of the Ring, with Ian McKellen and Elijah Wood back. On the same day, the Russo brothers follow Doomsday with Secret Wars.
+
+Zelda, Starfighter, Spider-Verse, Man of Tomorrow and the rest haven't had a public trailer yet. We'll add them here when they land.
 
 ## Also on the calendar
 
